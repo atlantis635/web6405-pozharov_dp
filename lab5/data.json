@@ -1,0 +1,17 @@
+{
+  "/players": {
+    "get": {
+      "data": [
+        {"name": "Kroupi", "position": "ST", "rating": 80},
+        {"name": "Mayulu", "position": "CM", "rating": 79},
+        {"name": "Kolo", "position": "CB", "rating": 74},
+        {"name": "Karchaoui", "position": "CM", "rating": 87}
+      ]
+    }
+  },
+  "/search": {
+    "post": {
+      "data": {"message": "Запрос отправлен."}
+    }
+  }
+}
